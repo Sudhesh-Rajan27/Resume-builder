@@ -1,0 +1,7 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["vitest/globals", "vitest/importMeta", "vite/client", "node"]
+  },
+  "include": ["src/**/*.test.*", "src/**/*.spec.*", "src/**/*.d.ts", "vite.config.ts"]
+}
